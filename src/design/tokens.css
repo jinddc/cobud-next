@@ -1,0 +1,25 @@
+:root {
+  --color-brand-500: #665cf6;
+  --color-brand-600: #5548e8;
+  --color-neutral-0: #ffffff;
+  --color-neutral-50: #f8fafc;
+  --color-neutral-200: #e2e8f0;
+  --color-neutral-600: #475569;
+  --color-neutral-950: #0f172a;
+  --background-page: var(--color-neutral-0);
+  --background-surface: var(--color-neutral-50);
+  --foreground-primary: var(--color-neutral-950);
+  --foreground-muted: var(--color-neutral-600);
+  --border-default: var(--color-neutral-200);
+  --action-primary: var(--color-brand-500);
+  --action-primary-hover: var(--color-brand-600);
+  --radius-lg: 1.25rem;
+  --shadow-sm: 0 1px 2px rgb(15 23 42 / 0.06);
+  --shadow-lg: 0 24px 60px rgb(15 23 42 / 0.12);
+  --container-page: 80rem;
+
+  /* Icon geometry uses semantic sizes instead of one-off consumer values. */
+  --icon-size-sm: 1rem;
+  --icon-size-md: 1.25rem;
+  --icon-size-lg: 1.5rem;
+}
