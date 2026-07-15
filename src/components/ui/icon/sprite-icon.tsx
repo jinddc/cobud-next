@@ -39,7 +39,13 @@ export function SpriteIcon({
       className={cn("icon-frame", className)}
       style={style}
     >
-      <svg aria-hidden="true" focusable="false" viewBox={viewBox} width="100%" height="100%">
+      <svg
+        aria-hidden="true"
+        focusable="false"
+        viewBox={viewBox}
+        width="100%"
+        height="100%"
+      >
         <use href={`${spriteUrl}#${name}`} />
       </svg>
     </span>

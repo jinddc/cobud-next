@@ -2,7 +2,12 @@ import type { CSSProperties } from "react";
 
 import { cn } from "@/lib/cn";
 
-import { iconSizeValues, type IconAccessibility, type IconSize, type IconSource } from "./icon.types";
+import {
+  iconSizeValues,
+  type IconAccessibility,
+  type IconSize,
+  type IconSource,
+} from "./icon.types";
 
 type IconProps = IconAccessibility & {
   source: IconSource;
